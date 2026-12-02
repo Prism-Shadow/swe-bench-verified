@@ -71,7 +71,7 @@ def write_task(directory, row):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    packages = sorted(p.name for p in ROOT.glob("penguinharness-benchmark-*") if (p / "tasks").is_dir())
+    packages = sorted(p.name for p in ROOT.iterdir() if p.is_dir() and not p.name.startswith(".") and (p / "tasks").is_dir())
     parser.add_argument("package", choices=packages)
     parser.add_argument("task", nargs="?", help="instance ID; omit to prepare the whole package")
     parser.add_argument("--parquet", type=Path, help="local copy of the pinned official split")

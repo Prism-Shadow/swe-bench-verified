@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "benchmark_id": "penguinharness-benchmark-swe-bench-verified",
+ "benchmark_id": "swe-bench-verified",
  "tasks": [
   {
    "instance_id": "astropy__astropy-12907",
