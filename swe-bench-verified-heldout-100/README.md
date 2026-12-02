@@ -8,7 +8,7 @@ Case IDs retain their numbers in the original 500-case package.
 
 The cases were selected independently with `random.Random(42).sample(sorted(all_case_ids), 100)` and sorted after selection.
 The source dataset is [SWE-bench Verified at `78f471bf655a3137b2e8a75af1501690ec009ec3`](https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/tree/78f471bf655a3137b2e8a75af1501690ec009ec3).
-The Harbor task adaptation is from [benchmark commit `496175abb179dd094fe59e7e12e0e11699a523e2`](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/496175abb179dd094fe59e7e12e0e11699a523e2/data/swe-bench-verified).
+The Harbor task adaptation is from [benchmark commit `496175abb179dd094fe59e7e12e0e11699a523e2`](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/496175abb179dd094fe59e7e12e0e11699a523e2/data/penguinharness-benchmark-swe-bench-verified).
 It uses the official SWE-bench grader, version 5.0.2, from commit `02e7a74ffd0b707aab73d203fe87bdc7c76afc8e`.
 
 Run with Harbor 0.23.0 and the evaluator’s `ADAPTER_DIR`.
